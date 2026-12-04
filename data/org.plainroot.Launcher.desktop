@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Plainroot Launcher
+Name[ar]=مشغّل Plainroot
+Name[de]=Plainroot-Starter
+Name[he]=מפעיל Plainroot
+Name[ru]=Меню запуска Plainroot
+Comment=Find and launch applications
+Comment[ar]=ابحث عن التطبيقات وشغّلها
+Comment[de]=Anwendungen suchen und starten
+Comment[he]=חיפוש והפעלה של יישומים
+Comment[ru]=Поиск и запуск приложений
+Exec=plainroot-launcher
+Icon=system-search
+Terminal=false
+Categories=Utility;

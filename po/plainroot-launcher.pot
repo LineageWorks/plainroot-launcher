@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-launcher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: Lineage Works\n"
+"Language-Team: pot\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/launcher.cpp
+msgid "Launcher"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Search"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Close launcher"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Search applications"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Calculate an expression"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Search Unicode or emoji"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Search installed fonts"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Filter choices"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Apps"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Math"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Unicode"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Fonts"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "No matches"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Enter an expression"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Invalid expression"
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Could not write the selection."
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Could not launch the application."
+msgstr ""
+
+#: src/launcher.cpp
+msgid "Could not copy the result."
+msgstr ""
+
+#: src/main.cpp
+msgid "Usage: plainroot-launcher [OPTIONS]"
+msgstr ""
+
+#: src/main.cpp
+msgid "Start without opening a window."
+msgstr ""
+
+#: src/main.cpp
+msgid "Open or close the launcher."
+msgstr ""
+
+#: src/main.cpp
+msgid "Open a finder: desktop, math, unicode, or font."
+msgstr ""
+
+#: src/main.cpp
+msgid "Stop the running launcher."
+msgstr ""
+
+#: src/main.cpp
+msgid "Read choices from standard input and print the selected line."
+msgstr ""
+
+#: src/main.cpp
+msgid "Could not initialize the launcher."
+msgstr ""
+
+#: src/main.cpp
+msgid "Choose up to 10,000 UTF-8 lines with at most 4,096 bytes each."
+msgstr ""
+
+#: src/main.cpp
+msgid "Could not connect to the launcher service."
+msgstr ""
+
+#: src/main.cpp
+msgid "Could not open the launcher."
+msgstr ""
+
+#: src/main.cpp
+msgid "The launcher stopped unexpectedly."
+msgstr ""

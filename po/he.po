@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-launcher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: Lineage Works\n"
+"Language-Team: he\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==2 ? 1 : 2);\n"
+
+#: src/launcher.cpp
+msgid "Launcher"
+msgstr "מפעיל היישומים"
+
+#: src/launcher.cpp
+msgid "Search"
+msgstr "חיפוש"
+
+#: src/launcher.cpp
+msgid "Close launcher"
+msgstr "סגירת מפעיל היישומים"
+
+#: src/launcher.cpp
+msgid "Search applications"
+msgstr "חיפוש יישומים"
+
+#: src/launcher.cpp
+msgid "Calculate an expression"
+msgstr "חישוב ביטוי"
+
+#: src/launcher.cpp
+msgid "Search Unicode or emoji"
+msgstr "חיפוש תווי יוניקוד או אמוג׳י"
+
+#: src/launcher.cpp
+msgid "Search installed fonts"
+msgstr "חיפוש גופנים מותקנים"
+
+#: src/launcher.cpp
+msgid "Filter choices"
+msgstr "סינון אפשרויות"
+
+#: src/launcher.cpp
+msgid "Apps"
+msgstr "יישומים"
+
+#: src/launcher.cpp
+msgid "Math"
+msgstr "חישוב"
+
+#: src/launcher.cpp
+msgid "Unicode"
+msgstr "יוניקוד"
+
+#: src/launcher.cpp
+msgid "Fonts"
+msgstr "גופנים"
+
+#: src/launcher.cpp
+msgid "No matches"
+msgstr "אין תוצאות תואמות"
+
+#: src/launcher.cpp
+msgid "Enter an expression"
+msgstr "יש להזין ביטוי"
+
+#: src/launcher.cpp
+msgid "Invalid expression"
+msgstr "הביטוי אינו תקין"
+
+#: src/launcher.cpp
+msgid "Could not write the selection."
+msgstr "לא ניתן לכתוב את השורה שנבחרה."
+
+#: src/launcher.cpp
+msgid "Could not launch the application."
+msgstr "לא ניתן להפעיל את היישום."
+
+#: src/launcher.cpp
+msgid "Could not copy the result."
+msgstr "לא ניתן להעתיק את התוצאה."
+
+#: src/main.cpp
+msgid "Usage: plainroot-launcher [OPTIONS]"
+msgstr "שימוש: plainroot-launcher [אפשרויות]"
+
+#: src/main.cpp
+msgid "Start without opening a window."
+msgstr "הפעלה ללא פתיחת חלון."
+
+#: src/main.cpp
+msgid "Open or close the launcher."
+msgstr "פתיחה או סגירה של מפעיל היישומים."
+
+#: src/main.cpp
+msgid "Open a finder: desktop, math, unicode, or font."
+msgstr "פתיחת מצב חיפוש: desktop, math, unicode או font."
+
+#: src/main.cpp
+msgid "Stop the running launcher."
+msgstr "עצירת מפעיל היישומים הפעיל."
+
+#: src/main.cpp
+msgid "Read choices from standard input and print the selected line."
+msgstr "קריאת אפשרויות מהקלט התקני והדפסת השורה שנבחרה."
+
+#: src/main.cpp
+msgid "Could not initialize the launcher."
+msgstr "לא ניתן לאתחל את מפעיל היישומים."
+
+#: src/main.cpp
+msgid "Choose up to 10,000 UTF-8 lines with at most 4,096 bytes each."
+msgstr "אפשר להזין עד 10,000 שורות UTF-8, באורך של עד 4,096 בתים כל אחת."
+
+#: src/main.cpp
+msgid "Could not connect to the launcher service."
+msgstr "לא ניתן להתחבר לשירות מפעיל היישומים."
+
+#: src/main.cpp
+msgid "Could not open the launcher."
+msgstr "לא ניתן לפתוח את מפעיל היישומים."
+
+#: src/main.cpp
+msgid "The launcher stopped unexpectedly."
+msgstr "מפעיל היישומים נעצר במפתיע."

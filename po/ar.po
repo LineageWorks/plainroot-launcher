@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-launcher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: Lineage Works\n"
+"Language-Team: ar\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#: src/launcher.cpp
+msgid "Launcher"
+msgstr "مشغّل التطبيقات"
+
+#: src/launcher.cpp
+msgid "Search"
+msgstr "بحث"
+
+#: src/launcher.cpp
+msgid "Close launcher"
+msgstr "أغلق مشغّل التطبيقات"
+
+#: src/launcher.cpp
+msgid "Search applications"
+msgstr "البحث عن تطبيقات"
+
+#: src/launcher.cpp
+msgid "Calculate an expression"
+msgstr "احسب تعبيرًا رياضيًا"
+
+#: src/launcher.cpp
+msgid "Search Unicode or emoji"
+msgstr "البحث عن رموز يونيكود أو إيموجي"
+
+#: src/launcher.cpp
+msgid "Search installed fonts"
+msgstr "البحث عن الخطوط المثبّتة"
+
+#: src/launcher.cpp
+msgid "Filter choices"
+msgstr "تصفية الخيارات"
+
+#: src/launcher.cpp
+msgid "Apps"
+msgstr "التطبيقات"
+
+#: src/launcher.cpp
+msgid "Math"
+msgstr "الحساب"
+
+#: src/launcher.cpp
+msgid "Unicode"
+msgstr "يونيكود"
+
+#: src/launcher.cpp
+msgid "Fonts"
+msgstr "الخطوط"
+
+#: src/launcher.cpp
+msgid "No matches"
+msgstr "لا توجد نتائج مطابقة"
+
+#: src/launcher.cpp
+msgid "Enter an expression"
+msgstr "أدخل تعبيرًا رياضيًا"
+
+#: src/launcher.cpp
+msgid "Invalid expression"
+msgstr "التعبير غير صالح"
+
+#: src/launcher.cpp
+msgid "Could not write the selection."
+msgstr "تعذّر إخراج الخيار المحدد."
+
+#: src/launcher.cpp
+msgid "Could not launch the application."
+msgstr "تعذّر تشغيل التطبيق."
+
+#: src/launcher.cpp
+msgid "Could not copy the result."
+msgstr "تعذّر نسخ النتيجة."
+
+#: src/main.cpp
+msgid "Usage: plainroot-launcher [OPTIONS]"
+msgstr "الاستخدام: plainroot-launcher [الخيارات]"
+
+#: src/main.cpp
+msgid "Start without opening a window."
+msgstr "ابدأ دون فتح نافذة."
+
+#: src/main.cpp
+msgid "Open or close the launcher."
+msgstr "افتح مشغّل التطبيقات أو أغلقه."
+
+#: src/main.cpp
+msgid "Open a finder: desktop, math, unicode, or font."
+msgstr "افتح أحد أوضاع البحث: desktop أو math أو unicode أو font."
+
+#: src/main.cpp
+msgid "Stop the running launcher."
+msgstr "أوقف مشغّل التطبيقات قيد التشغيل."
+
+#: src/main.cpp
+msgid "Read choices from standard input and print the selected line."
+msgstr "اقرأ الخيارات من الإدخال القياسي واطبع السطر المحدد."
+
+#: src/main.cpp
+msgid "Could not initialize the launcher."
+msgstr "تعذّرت تهيئة مشغّل التطبيقات."
+
+#: src/main.cpp
+msgid "Choose up to 10,000 UTF-8 lines with at most 4,096 bytes each."
+msgstr "يمكن إدخال ما يصل إلى ١٠٬٠٠٠ سطر بترميز UTF-8، بحد أقصى ٤٬٠٩٦ بايت لكل سطر."
+
+#: src/main.cpp
+msgid "Could not connect to the launcher service."
+msgstr "تعذّر الاتصال بخدمة مشغّل التطبيقات."
+
+#: src/main.cpp
+msgid "Could not open the launcher."
+msgstr "تعذّر فتح مشغّل التطبيقات."
+
+#: src/main.cpp
+msgid "The launcher stopped unexpectedly."
+msgstr "توقّف مشغّل التطبيقات على نحو غير متوقّع."

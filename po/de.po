@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-launcher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: Lineage Works\n"
+"Language-Team: de\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/launcher.cpp
+msgid "Launcher"
+msgstr "Starter"
+
+#: src/launcher.cpp
+msgid "Search"
+msgstr "Suchen"
+
+#: src/launcher.cpp
+msgid "Close launcher"
+msgstr "Starter schließen"
+
+#: src/launcher.cpp
+msgid "Search applications"
+msgstr "Anwendungen suchen"
+
+#: src/launcher.cpp
+msgid "Calculate an expression"
+msgstr "Ausdruck berechnen"
+
+#: src/launcher.cpp
+msgid "Search Unicode or emoji"
+msgstr "Unicode-Zeichen oder Emojis suchen"
+
+#: src/launcher.cpp
+msgid "Search installed fonts"
+msgstr "Installierte Schriften suchen"
+
+#: src/launcher.cpp
+msgid "Filter choices"
+msgstr "Auswahl filtern"
+
+#: src/launcher.cpp
+msgid "Apps"
+msgstr "Apps"
+
+#: src/launcher.cpp
+msgid "Math"
+msgstr "Rechnen"
+
+#: src/launcher.cpp
+msgid "Unicode"
+msgstr "Unicode"
+
+#: src/launcher.cpp
+msgid "Fonts"
+msgstr "Schriften"
+
+#: src/launcher.cpp
+msgid "No matches"
+msgstr "Keine Treffer"
+
+#: src/launcher.cpp
+msgid "Enter an expression"
+msgstr "Ausdruck eingeben"
+
+#: src/launcher.cpp
+msgid "Invalid expression"
+msgstr "Ungültiger Ausdruck"
+
+#: src/launcher.cpp
+msgid "Could not write the selection."
+msgstr "Die Auswahl konnte nicht ausgegeben werden."
+
+#: src/launcher.cpp
+msgid "Could not launch the application."
+msgstr "Die Anwendung konnte nicht gestartet werden."
+
+#: src/launcher.cpp
+msgid "Could not copy the result."
+msgstr "Das Ergebnis konnte nicht kopiert werden."
+
+#: src/main.cpp
+msgid "Usage: plainroot-launcher [OPTIONS]"
+msgstr "Aufruf: plainroot-launcher [OPTIONEN]"
+
+#: src/main.cpp
+msgid "Start without opening a window."
+msgstr "Ohne Fenster starten."
+
+#: src/main.cpp
+msgid "Open or close the launcher."
+msgstr "Den Starter öffnen oder schließen."
+
+#: src/main.cpp
+msgid "Open a finder: desktop, math, unicode, or font."
+msgstr "Eine Suche öffnen: desktop, math, unicode oder font."
+
+#: src/main.cpp
+msgid "Stop the running launcher."
+msgstr "Laufenden Starter beenden."
+
+#: src/main.cpp
+msgid "Read choices from standard input and print the selected line."
+msgstr "Optionen aus der Standardeingabe lesen und die ausgewählte Zeile ausgeben."
+
+#: src/main.cpp
+msgid "Could not initialize the launcher."
+msgstr "Der Starter konnte nicht initialisiert werden."
+
+#: src/main.cpp
+msgid "Choose up to 10,000 UTF-8 lines with at most 4,096 bytes each."
+msgstr "Bis zu 10.000 UTF-8-Zeilen mit jeweils höchstens 4.096 Bytes sind zulässig."
+
+#: src/main.cpp
+msgid "Could not connect to the launcher service."
+msgstr "Die Verbindung zum Starter-Dienst konnte nicht hergestellt werden."
+
+#: src/main.cpp
+msgid "Could not open the launcher."
+msgstr "Der Starter konnte nicht geöffnet werden."
+
+#: src/main.cpp
+msgid "The launcher stopped unexpectedly."
+msgstr "Der Starter wurde unerwartet beendet."

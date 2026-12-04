@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-launcher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: Lineage Works\n"
+"Language-Team: ru\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#: src/launcher.cpp
+msgid "Launcher"
+msgstr "Меню запуска"
+
+#: src/launcher.cpp
+msgid "Search"
+msgstr "Поиск"
+
+#: src/launcher.cpp
+msgid "Close launcher"
+msgstr "Закрыть меню запуска"
+
+#: src/launcher.cpp
+msgid "Search applications"
+msgstr "Поиск приложений"
+
+#: src/launcher.cpp
+msgid "Calculate an expression"
+msgstr "Вычислить выражение"
+
+#: src/launcher.cpp
+msgid "Search Unicode or emoji"
+msgstr "Поиск символов Юникода или эмодзи"
+
+#: src/launcher.cpp
+msgid "Search installed fonts"
+msgstr "Поиск установленных шрифтов"
+
+#: src/launcher.cpp
+msgid "Filter choices"
+msgstr "Фильтр вариантов"
+
+#: src/launcher.cpp
+msgid "Apps"
+msgstr "Приложения"
+
+#: src/launcher.cpp
+msgid "Math"
+msgstr "Расчёт"
+
+#: src/launcher.cpp
+msgid "Unicode"
+msgstr "Юникод"
+
+#: src/launcher.cpp
+msgid "Fonts"
+msgstr "Шрифты"
+
+#: src/launcher.cpp
+msgid "No matches"
+msgstr "Совпадений нет"
+
+#: src/launcher.cpp
+msgid "Enter an expression"
+msgstr "Введите выражение"
+
+#: src/launcher.cpp
+msgid "Invalid expression"
+msgstr "Недопустимое выражение"
+
+#: src/launcher.cpp
+msgid "Could not write the selection."
+msgstr "Не удалось вывести выбранную строку."
+
+#: src/launcher.cpp
+msgid "Could not launch the application."
+msgstr "Не удалось запустить приложение."
+
+#: src/launcher.cpp
+msgid "Could not copy the result."
+msgstr "Не удалось скопировать результат."
+
+#: src/main.cpp
+msgid "Usage: plainroot-launcher [OPTIONS]"
+msgstr "Использование: plainroot-launcher [ПАРАМЕТРЫ]"
+
+#: src/main.cpp
+msgid "Start without opening a window."
+msgstr "Запустить без открытия окна."
+
+#: src/main.cpp
+msgid "Open or close the launcher."
+msgstr "Открыть или закрыть меню запуска."
+
+#: src/main.cpp
+msgid "Open a finder: desktop, math, unicode, or font."
+msgstr "Открыть режим поиска: desktop, math, unicode или font."
+
+#: src/main.cpp
+msgid "Stop the running launcher."
+msgstr "Остановить работающий процесс запуска."
+
+#: src/main.cpp
+msgid "Read choices from standard input and print the selected line."
+msgstr "Считать варианты из стандартного ввода и вывести выбранную строку."
+
+#: src/main.cpp
+msgid "Could not initialize the launcher."
+msgstr "Не удалось инициализировать меню запуска."
+
+#: src/main.cpp
+msgid "Choose up to 10,000 UTF-8 lines with at most 4,096 bytes each."
+msgstr "Допускается до 10 000 строк UTF-8 размером до 4096 байт каждая."
+
+#: src/main.cpp
+msgid "Could not connect to the launcher service."
+msgstr "Не удалось подключиться к службе запуска."
+
+#: src/main.cpp
+msgid "Could not open the launcher."
+msgstr "Не удалось открыть меню запуска."
+
+#: src/main.cpp
+msgid "The launcher stopped unexpectedly."
+msgstr "Меню запуска неожиданно завершило работу."
