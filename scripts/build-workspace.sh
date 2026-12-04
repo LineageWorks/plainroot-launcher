@@ -13,7 +13,8 @@ for project in "${API_PROJECTS[@]}"; do
 done
 pkg_path="$(IFS=:; printf '%s' "${pkg_dirs[*]}")"
 if ! plainroot_meson_ninja_tree_ready "$launcher_build"; then
-  plainroot_meson_configure "$launcher_root" "$launcher_build" -Dpkg_config_path="$pkg_path"
+  plainroot_meson_configure "$launcher_root" "$launcher_build" \
+    --prefix "${PLAINROOT_PREFIX:-/usr}" -Dpkg_config_path="$pkg_path"
 fi
 meson compile -C "$launcher_build"
 
